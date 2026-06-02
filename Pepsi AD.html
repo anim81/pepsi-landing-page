@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pepsi - Rafraîchis ton monde</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: linear-gradient(135deg, #004b93, #001f54);
+        color: white;
+        min-height: 100vh;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 10%;
+      }
+
+      .logo {
+        font-size: 2rem;
+        font-weight: bold;
+        color: white;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        font-weight: 500;
+      }
+
+      .hero {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 60px 10%;
+        min-height: 80vh;
+      }
+
+      .content {
+        max-width: 550px;
+      }
+
+      .content h1 {
+        font-size: 4rem;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+      }
+
+      .content p {
+        font-size: 1.1rem;
+        line-height: 1.7;
+        margin-bottom: 30px;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 15px 35px;
+        background: #e32934;
+        color: white;
+        text-decoration: none;
+        border-radius: 30px;
+        font-size: 1rem;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #ff4757;
+        transform: scale(1.05);
+      }
+
+      .product img {
+        width: 350px;
+        filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.4));
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: rgba(0, 0, 0, 0.2);
+      }
+
+      @media (max-width: 900px) {
+        .hero {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .content h1 {
+          font-size: 3rem;
+        }
+
+        .product {
+          margin-top: 40px;
+        }
+
+        .product img {
+          width: 250px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">PEPSI</div>
+
+      <nav>
+        <a href="#">Accueil</a>
+        <a href="#">Produits</a>
+        <a href="#">Promotions</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="content">
+        <h1>Pepsi</h1>
+
+        <p>
+          Découvrez le goût légendaire de Pepsi. Une boisson rafraîchissante qui
+          accompagne vos meilleurs moments. Profitez d'une expérience unique
+          avec une saveur intense et pétillante.
+        </p>
+
+        <a href="#" class="btn">Acheter Maintenant</a>
+      </div>
+
+      <div class="product">
+        <img
+          src="https://feldschloesschen.ch/cdn/shop/files/Pepsi_Header_Desktop2.jpg?v=1764064752&width=502"
+          alt="Pepsi"
+        />
+      </div>
+    </section>
+
+    <footer>© 2026 Pepsi Advertising Landing Page</footer>
+  </body>
+</html>
